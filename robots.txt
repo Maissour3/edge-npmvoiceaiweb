@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://npmvoiceaiweb.onrender.com/sitemap.xml
+Sitemap: https://npmvoiceaiweb-ooo5.onrender.com/sitemap.xml
